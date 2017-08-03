@@ -1,6 +1,6 @@
 # Plumber Manchester
 
-So basically, for my 1st Rails peoject, I am going to build a new website for a [Plumber Manchester](http://www.manchesterplumber247365.co.uk/), using Ruby on Rails, as I am looking to change over from Wordpress and Weebly. 
+So basically, for my 1st Rails project, I am going to build a new website for a [Plumber Manchester](http://www.manchesterplumber247365.co.uk/), using Ruby on Rails, as I am looking to change over from Wordpress and Weebly. 
 
 In my experience of using Wordpress, I have struggled to get high ranking for Plumber Manchester, so perhaps this will give the site a boost in the search engines.
 
